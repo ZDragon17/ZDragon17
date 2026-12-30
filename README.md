@@ -22,12 +22,13 @@
 
 ---
 
-### 开源与业余项目
+### 代表项目与开源工具
 
-> 工作期间的能源云平台生产代码归属公司未公开，这里收录业余构建的 AI 工程工具链与端侧小工具。
+> 任职期间的公司生产代码不在此公开；下面均为个人独立构建并开源的代表作品（新能源物联网平台 + AI 工程工具链 + 端侧工具）。
 
-| 项目 | 语言 | 一句话说明 |
+| 项目 | 技术栈 | 一句话说明 |
 | --- | --- | --- |
+| **[energy-ems-v2](https://github.com/ZDragon17/energy-ems-v2)** | Java 21 / Spring Boot / Vue 3 | **源枢能源管理平台（AGPL-3.0）**：储能/光储充电站一站式运营平台，覆盖 MQTT/Modbus/IEC-104/OCPP 接入、TimescaleDB 遥测落库、真实计费账单闭环、三级告警责任链、VPP 结算与多租户隔离 |
 | **[dsh-agent-pack](https://github.com/ZDragon17/dsh-agent-pack)** | JavaScript | 多 Agent CLI 蜂群/狼群编排调度台（DSH 插件）：真实探活、实测能力路由、verify/fix 闭环、异源复审与任务账本逐字续跑 |
 | **[oh-my-llm](https://github.com/ZDragon17/oh-my-llm)** | TypeScript | 多后端 Agentic 编程 CLI：兼容 OpenAI / Anthropic 双协议，危险操作默认拒绝，内置会话、沙箱与后台任务 |
 | **[oh-my-claude](https://github.com/ZDragon17/oh-my-claude)** | Shell | 基于中国传统文化隐喻设计的 Claude Code 多角色编排插件（5 ★） |
